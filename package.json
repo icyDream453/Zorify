@@ -1,0 +1,14 @@
+{
+  "name": "workout-split",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": { "prep": "rm -rf www && cp -r pwa www" },
+  "dependencies": {
+    "@capacitor/android": "^6.1.2",
+    "@capacitor/core": "^6.1.2"
+  },
+  "devDependencies": {
+    "@capacitor/assets": "^3.0.5",
+    "@capacitor/cli": "^6.1.2"
+  }
+}
